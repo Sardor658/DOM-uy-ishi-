@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  .container {
+    background: #fff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    width: 750px;
+    text-align: center;
+  }
+  
+  h1 {
+    font-size: 26px;
+    color: #222;
+    margin-bottom: 30px;
+  }
+
+
+  .input-box {
+    margin-bottom: 35px;
+  }
+  
+  .input-box label {
+    font-weight: 600;
+    font-size: 16px;
+    margin-right: 10px;
+  }
+  
+  .input-box input {
+    padding: 10px 12px;
+    width: 120px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 15px;
+    margin-right: 10px;
+  }
+  
+  .input-box button {
+    padding: 10px 20px;
+    background: #d9d9d9;
+    border: none;
+    color: #222;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  
+  .cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  .card {
+    flex: 1;
+    background: #fafafa;
+    border: 1px solid #ddd;
+    border-radius: 14px;
+    padding: 25px 15px;
+    transition: transform 0.3s, border-color 0.3s;
+    text-align: center;
+  }
+  
+
+  .icon img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 12px;
+  }
+  
+  .card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #222;
+  }
+  
+  .card p {
+    font-size: 16px;
+    color: #666;
+  }
+
+  
